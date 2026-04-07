@@ -1,6 +1,7 @@
 package com.claude.codegen.provider;
 
 import com.claude.codegen.types.*;
+import com.claude.codegen.tools.ToolSchema;
 import java.util.List;
 import java.util.function.Consumer;
 
